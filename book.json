@@ -1,0 +1,16 @@
+{
+  "title": "Return to Zero",
+  "subtitle": "Episode 1 · sample",
+  "pages": 3,
+  "pageWidth": 1120,
+  "pageHeight": 2240,
+  "pagePattern": "pages/{n}.jpg",
+  "pad": 2,
+  "titles": ["Return to Zero", "Flashback: How I Died", "The Wastelands"],
+  "trailer": null,
+  "trailerPoster": null,
+  "trailerLabel": "Official trailer",
+  "credit": "Sample pages: Return to Zero · Meta AI",
+  "endText": "End of the sample. The full episode: https://pwntechx.github.io/Newsz/returntozero/",
+  "back": { "href": "https://pwntechx.github.io/Newsz/returntozero/", "label": "← FULL EPISODE" }
+}
